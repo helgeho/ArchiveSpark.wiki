@@ -34,7 +34,7 @@ Finally, you can save your data in a pretty JSON format:
 enriched.saveAsJson("out.json")
 ```
 
-#### Caveats
+### Caveats
 
 1. ArchiveSpark requires some implicit functions to be imported: `import de.l3s.archivespark.implicits._`
 2. ArchiveSpark requires the `KryoSerializer` to be set as Spark's serializer with the parameter `--conf spark.serializer=org.apache.spark.serializer.KryoSerializer`
